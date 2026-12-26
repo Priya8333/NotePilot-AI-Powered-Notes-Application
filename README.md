@@ -46,7 +46,7 @@ https://github.com/user-attachments/assets/3abe6a09-5646-443b-898d-3485e2599518
 
 ## 📸 Working of Project
 
-### 1. Workspace
+### 1. Login/Signup Page
 
 <img width="740" alt="NotePilot Workspace" src="https://github.com/user-attachments/assets/438b3f0a-94a1-4722-b93a-c00a5cc20435" />
 
@@ -54,7 +54,7 @@ https://github.com/user-attachments/assets/3abe6a09-5646-443b-898d-3485e2599518
 
 <img width="730" alt="NotePilot Notes" src="https://github.com/user-attachments/assets/31cb0a5f-6f76-4307-8597-a03a08350823" />
 
-### 3. AI Assistant
+### 3. Note Deletion
 
 <img width="712" alt="NotePilot AI Assistant" src="https://github.com/user-attachments/assets/0b527a77-a6a8-4cd5-b4e0-99ee3681942f" />
 
